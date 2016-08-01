@@ -5,5 +5,5 @@ Branches:
 * standalone: évolution pour fonctionner dans tomcat.
 * standaloneVersion: ???
 
-Merci pour tout ajout de branches de décrire ici la fonction de la branche.
+Merci pour tout ajout de branches, merci de décrire ici la fonction de la branche.
 A des fin d'expérimentation, mieux vaut cloner le projet dans votre Github personnel et faire joujou. Une merge request permettra de reporter le contenu.
